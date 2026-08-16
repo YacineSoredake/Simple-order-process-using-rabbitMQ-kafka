@@ -1,0 +1,19 @@
+{
+  "name": "order-pipeline-kafka",
+  "version": "1.0.0",
+  "description": "Practice project: Kafka order processing pipeline with a producer and three independent consumer groups",
+  "main": "producer/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "producer": "node producer/index.js",
+    "notifications": "node consumers/notifications.js",
+    "inventory": "node consumers/inventory.js",
+    "analytics": "node consumers/analytics.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "kafkajs": "^2.2.4",
+    "uuid": "^11.0.5"
+  }
+}

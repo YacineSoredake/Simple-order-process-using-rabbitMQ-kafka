@@ -1,0 +1,19 @@
+{
+  "name": "order-pipeline",
+  "version": "1.0.0",
+  "description": "Practice project: RabbitMQ order processing pipeline with a producer and three independent consumers",
+  "main": "producer/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "producer": "node producer/index.js",
+    "notifications": "node consumers/notifications.js",
+    "inventory": "node consumers/inventory.js",
+    "analytics": "node consumers/analytics.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "uuid": "^11.0.5"
+  }
+}
